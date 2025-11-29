@@ -1,0 +1,5 @@
+- [ ] Update android/app/build.gradle.kts to set targetSdkVersion(35)
+- [ ] Update lib/services/geofence_service.dart to fix GeofenceServicePlatform and radius issues
+- [ ] Run flutter clean
+- [ ] Run flutter pub get
+- [ ] Run flutter run to build and deploy to mobile
